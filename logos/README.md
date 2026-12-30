@@ -19,7 +19,7 @@ assets:
 
 The HomeTruth logo is the foundation of the brand identity. It has two parts:
 the **building-block mark** (the "TH" square in three colours) and the
-**wordmark** ("Home" + "Truth" set in balanced Gill Sans weights, with "Truth"
+**wordmark** (supplied outlines, with "Truth"
 in cyan).
 
 ## Files in this folder

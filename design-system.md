@@ -75,7 +75,7 @@ When a value changes, change it once in `tokens/` and it flows everywhere.
 
 ## Brand at a glance
 
-- **Name & wordmark:** "Home" + "Truth", set in Gill Sans. "Truth" is rendered
+- **Name & wordmark:** Use the supplied logo lockup. "Truth" is rendered
   in cyan (`--ht-cyan`).
 - **Brand mark:** the "building blocks" symbol — a TH square in orange, purple
   and cyan, representing the smart building blocks of the service.
@@ -83,7 +83,7 @@ When a value changes, change it once in `tokens/` and it flows everywhere.
   insight so people can buy, manage and improve a home with confidence.
 - **Primary palette:** Orange `#E8651A`, Cyan `#00B4D8`, Purple `#8B3FA0`.
 - **Accent:** Green `#43B02A` (success / positive).
-- **Typeface:** Gill Sans — Light 300, Regular 400, Bold 700.
+- **Typeface:** Cabin Regular 400 for titles and sections, Cabin SemiBold 600 for short subheadings. Inter Regular 400 for text and controls, Inter SemiBold 600 for emphasis, selected states and table headers.
 - **Signature device:** the diagonal Orange → Purple → Cyan gradient.
 
 See [`foundations/colour.md`](./foundations/colour.md) for the full palette and

@@ -1,57 +1,21 @@
----
-title: Typography
-type: foundation
-category: foundations
-status: stable
-updated: 2026-05-25
-owner: Jason Ryan
-tokens: ../tokens/tokens.json
-tags:
-  - design-system
-  - foundation
-  - typography
----
+# HomeTruth typography
 
-# Typography
+Cabin Regular 400 for titles and sections, Cabin SemiBold 600 for short subheadings. Inter Regular 400 for text and controls, Inter SemiBold 600 for emphasis, selected states and table headers.
 
-HomeTruth sets everything in **Gill Sans** — a humanist sans-serif that reads
-as clear, calm and trustworthy. The wordmark balances Gill Sans weights across
-"Home" and "Truth".
+Use this hierarchy for the site, briefing pages, reports, investor material and partner communications. Preserve the supplied logo artwork.
 
-## Typeface
+| Role | Screen | Print briefing | Face |
+| --- | --- | --- | --- |
+| Opening title | 36–44px | 27pt | Cabin 400 |
+| Page or section | 24–28px | 18pt | Cabin 400 |
+| Short subheading | 18px | 12pt | Cabin 600 |
+| Introduction | 16px | 11pt | Inter 400 |
+| Body, links, controls and answers | 14px | 10.5pt | Inter 400 |
+| Label or source | 12px | 9pt | Inter 400 |
+| Key figure, table header or short emphasis | surrounding size | surrounding size | Inter 600 |
 
-- **Family:** Gill Sans
-- **Webfont family:** `HomeTruth Gill Sans`
-- **Weights:** Light 300, Regular 400, Bold 700
-- **Fallback stack:** `"HomeTruth Gill Sans", "Gill Sans", "Gill Sans MT", -apple-system, "Helvetica Neue", Arial, sans-serif`
+Use 1.5 line spacing for reading and 1.1–1.25 for headings. Keep long titles regular. Use emphasis sparingly. Keep input text at 16px where mobile zoom requires it. Scale slides for viewing distance while keeping this hierarchy.
 
-Token: `--font-base` (see [`tokens/tokens.css`](../tokens/tokens.css)).
+Load both real weights from the included OFL files. Disable synthetic faces. Embed fonts in portable HTML and PDF. Use Cabin and Inter in editable document styles. Where email clients block fonts, use Arial or the system sans-serif fallback. Keep code monospace.
 
-The product frontend self-hosts WOFF2 files for Light, Regular and Bold weights
-under `public/fonts/`. Confirm web embedding rights before distributing those
-font files outside authorised project repositories.
-
-## Type scale
-
-The scale is defined as utility classes in the product `index.html`. Use the
-class, not raw font sizes.
-
-| Class | Role |
-|-------|------|
-| `.type-hero` | Hero / landing headline |
-| `.type-h1` | Page title |
-| `.type-h2` | Section heading |
-| `.type-h3` | Sub-section heading |
-| `.type-h4` | Minor heading |
-| `.type-body-lg` | Lead / intro paragraph |
-| `.type-body` | Default body copy |
-| `.type-caption` | Captions, labels, fine print |
-
-## Usage notes
-
-- **Headlines:** Gill Sans Bold (700). Keep them short and confident.
-- **Body:** Gill Sans Regular (400) for readability; Light (300) only at large
-  sizes — it is too thin for small body text.
-- **Emphasis:** prefer weight (Bold) over italics; avoid all-caps for long runs
-  of text (the brand uses spaced caps only for the tagline lock-up).
-- **Line length:** aim for 60–75 characters for body copy.
+Before sharing, check the actual fonts offline, inspect narrow and wide layouts, check print pagination and confirm the PDF contains the intended fonts.
